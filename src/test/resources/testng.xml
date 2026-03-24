@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="JSONPlaceholder Final Project Suite">
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+    <test name="JSONPlaceholder Final Certification">
+        <classes>
+            <class name="com.jsonplaceholder.tests.PostApiTest"/>
+            <class name="com.jsonplaceholder.tests.CommentApiTest"/>
+            <class name="com.jsonplaceholder.tests.UserApiTest"/>
+        </classes>
+    </test>
+</suite>

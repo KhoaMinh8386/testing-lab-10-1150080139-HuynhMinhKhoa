@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-24T15:24:30 ICT" name="JSONPlaceholder Final Project Suite" finished-at="2026-03-24T15:24:35 ICT" duration-ms="5559">
+    <groups>
+    </groups>
+    <test started-at="2026-03-24T15:24:30 ICT" name="JSONPlaceholder Final Certification" finished-at="2026-03-24T15:24:35 ICT" duration-ms="5559">
+      <class name="com.jsonplaceholder.tests.UserApiTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.jsonplaceholder.tests.UserApiTest@70cf32e3]" started-at="2026-03-24T15:24:35 ICT" name="setup" finished-at="2026-03-24T15:24:35 ICT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testGetUserById_shouldReturnValidUserDetails()[pri:0, instance:com.jsonplaceholder.tests.UserApiTest@70cf32e3]" started-at="2026-03-24T15:24:35 ICT" name="testGetUserById_shouldReturnValidUserDetails" description="Test GET /users/1 - Should return valid user data" finished-at="2026-03-24T15:24:35 ICT" duration-ms="223" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserById_shouldReturnValidUserDetails -->
+        <test-method signature="testGetUsers_shouldReturn10Users()[pri:0, instance:com.jsonplaceholder.tests.UserApiTest@70cf32e3]" started-at="2026-03-24T15:24:35 ICT" name="testGetUsers_shouldReturn10Users" description="Test GET /users - Should return 10 users" finished-at="2026-03-24T15:24:35 ICT" duration-ms="184" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUsers_shouldReturn10Users -->
+      </class> <!-- com.jsonplaceholder.tests.UserApiTest -->
+      <class name="com.jsonplaceholder.tests.PostApiTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.jsonplaceholder.tests.PostApiTest@4a8355dd]" started-at="2026-03-24T15:24:30 ICT" name="setup" finished-at="2026-03-24T15:24:30 ICT" duration-ms="409" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testCreatePost_shouldReturn201AndValidData()[pri:0, instance:com.jsonplaceholder.tests.PostApiTest@4a8355dd]" started-at="2026-03-24T15:24:30 ICT" name="testCreatePost_shouldReturn201AndValidData" description="Test POST /posts - Should create new post" finished-at="2026-03-24T15:24:33 ICT" duration-ms="2473" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreatePost_shouldReturn201AndValidData -->
+        <test-method signature="testDeletePost_shouldReturn200()[pri:0, instance:com.jsonplaceholder.tests.PostApiTest@4a8355dd]" started-at="2026-03-24T15:24:33 ICT" name="testDeletePost_shouldReturn200" description="Test DELETE /posts/1" finished-at="2026-03-24T15:24:33 ICT" duration-ms="392" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeletePost_shouldReturn200 -->
+        <test-method signature="testGetPostById_shouldReturnValidPost(int)[pri:0, instance:com.jsonplaceholder.tests.PostApiTest@4a8355dd]" started-at="2026-03-24T15:24:33 ICT" name="testGetPostById_shouldReturnValidPost" description="Test GET /posts/{id} - Data Driven" data-provider="postIdProvider" finished-at="2026-03-24T15:24:34 ICT" duration-ms="405" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetPostById_shouldReturnValidPost -->
+        <test-method signature="testGetPostById_shouldReturnValidPost(int)[pri:0, instance:com.jsonplaceholder.tests.PostApiTest@4a8355dd]" started-at="2026-03-24T15:24:34 ICT" name="testGetPostById_shouldReturnValidPost" description="Test GET /posts/{id} - Data Driven" data-provider="postIdProvider" finished-at="2026-03-24T15:24:34 ICT" duration-ms="162" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetPostById_shouldReturnValidPost -->
+        <test-method signature="testGetPostById_shouldReturnValidPost(int)[pri:0, instance:com.jsonplaceholder.tests.PostApiTest@4a8355dd]" started-at="2026-03-24T15:24:34 ICT" name="testGetPostById_shouldReturnValidPost" description="Test GET /posts/{id} - Data Driven" data-provider="postIdProvider" finished-at="2026-03-24T15:24:34 ICT" duration-ms="204" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[3]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetPostById_shouldReturnValidPost -->
+        <test-method signature="testGetPosts_shouldReturn100Posts()[pri:0, instance:com.jsonplaceholder.tests.PostApiTest@4a8355dd]" started-at="2026-03-24T15:24:34 ICT" name="testGetPosts_shouldReturn100Posts" description="Test GET /posts - Should return 100 posts" finished-at="2026-03-24T15:24:34 ICT" duration-ms="351" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetPosts_shouldReturn100Posts -->
+        <test-method signature="testUpdatePost_shouldReturn200AndUpdatedData()[pri:0, instance:com.jsonplaceholder.tests.PostApiTest@4a8355dd]" started-at="2026-03-24T15:24:34 ICT" name="testUpdatePost_shouldReturn200AndUpdatedData" description="Test PUT /posts/1 - Should update post" finished-at="2026-03-24T15:24:35 ICT" duration-ms="401" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdatePost_shouldReturn200AndUpdatedData -->
+      </class> <!-- com.jsonplaceholder.tests.PostApiTest -->
+      <class name="com.jsonplaceholder.tests.CommentApiTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.jsonplaceholder.tests.CommentApiTest@66982506]" started-at="2026-03-24T15:24:35 ICT" name="setup" finished-at="2026-03-24T15:24:35 ICT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testGetCommentsByPostId_shouldReturn5Comments()[pri:0, instance:com.jsonplaceholder.tests.CommentApiTest@66982506]" started-at="2026-03-24T15:24:35 ICT" name="testGetCommentsByPostId_shouldReturn5Comments" description="Test GET /posts/1/comments - Should return 5 comments" finished-at="2026-03-24T15:24:35 ICT" duration-ms="245" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetCommentsByPostId_shouldReturn5Comments -->
+      </class> <!-- com.jsonplaceholder.tests.CommentApiTest -->
+    </test> <!-- JSONPlaceholder Final Certification -->
+  </suite> <!-- JSONPlaceholder Final Project Suite -->
+</testng-results>

@@ -1,0 +1,17 @@
+C:\TEST10\src\test\java\com\jsonplaceholder\api\CommentApi.java
+C:\TEST10\src\test\java\com\jsonplaceholder\api\PostApi.java
+C:\TEST10\src\test\java\com\jsonplaceholder\api\UserApi.java
+C:\TEST10\src\test\java\com\jsonplaceholder\base\JsonPlaceholderBaseTest.java
+C:\TEST10\src\test\java\com\jsonplaceholder\models\PostRequest.java
+C:\TEST10\src\test\java\com\jsonplaceholder\models\PostResponse.java
+C:\TEST10\src\test\java\com\jsonplaceholder\models\UserResponse.java
+C:\TEST10\src\test\java\com\jsonplaceholder\tests\CommentApiTest.java
+C:\TEST10\src\test\java\com\jsonplaceholder\tests\PostApiTest.java
+C:\TEST10\src\test\java\com\jsonplaceholder\tests\UserApiTest.java
+C:\TEST10\src\test\java\com\reqres\tests\ApiBaseTest.java
+C:\TEST10\src\test\java\com\reqres\tests\ApiUiIntegrationTests.java
+C:\TEST10\src\test\java\com\reqres\tests\AuthTests.java
+C:\TEST10\src\test\java\com\reqres\tests\PerformanceTests.java
+C:\TEST10\src\test\java\com\reqres\tests\SchemaValidationTests.java
+C:\TEST10\src\test\java\com\reqres\tests\UserLifecycleTests.java
+C:\TEST10\src\test\java\com\reqres\tests\UserTests.java

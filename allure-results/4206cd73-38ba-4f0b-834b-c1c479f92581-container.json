@@ -1,0 +1,1 @@
+{"uuid":"4206cd73-38ba-4f0b-834b-c1c479f92581","name":"com.reqres.tests.PerformanceTests","children":["10c4ba2a-acd4-4591-9f06-f84a6a4d4249"],"befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1774337145230,"stop":1774337145942}],"afters":[],"start":1774337145189,"stop":1774337147949}

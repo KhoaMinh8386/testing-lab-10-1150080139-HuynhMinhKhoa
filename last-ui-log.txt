@@ -1,0 +1,87 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------< com.reqres:rest-assured-testing >-------------------
+[INFO] Building rest-assured-testing 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ rest-assured-testing ---
+[INFO] skip non existing resourceDirectory C:\TEST10\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ rest-assured-testing ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ rest-assured-testing ---
+[INFO] Copying 5 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ rest-assured-testing ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ rest-assured-testing ---
+[INFO] Using auto detected provider org.apache.maven.surefire.testng.TestNGProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.reqres.tests.ApiUiIntegrationTests
+mvn : SLF4J: Failed to load 
+class "org.slf4j.impl.StaticL
+oggerBinder".
+At line:1 char:1
++ mvn test 
+-Dtest=ApiUiIntegrationTests 
+2>&1 | Out-File -FilePath 
+last- ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (SLF4J:   
+  Failed t...cLoggerBinder   
+ ".:String) [], RemoteExc    
+eption
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+SLF4J: Defaulting to 
+no-operation (NOP) logger 
+implementation
+SLF4J: See http://www.slf4j.o
+rg/codes.html#StaticLoggerBin
+der for further details.
+Mar 24, 2026 2:37:01 PM org.o
+penqa.selenium.devtools.CdpVe
+rsionFinder findNearestMatch
+WARNING: Unable to find CDP 
+implementation matching 146
+Mar 24, 2026 2:37:01 PM org.o
+penqa.selenium.chromium.Chrom
+iumDriver lambda$new$5
+WARNING: Unable to find 
+version of CDP to use for 
+146.0.7680.164. You may need 
+to include a dependency on a 
+specific version of the CDP 
+using something similar to `o
+rg.seleniumhq.selenium:seleni
+um-devtools-v86:4.21.0` 
+where the version ("v86") 
+matches the version of the 
+chromium-based browser 
+you're using and the version 
+number of the artifact is 
+the same as Selenium's.
+API Status: UP | Token acquired.
+API Status: UP | Token acquired.
+UI Flow Successful: Added 2 items and verified.
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.566 s -- in com.reqres.tests.ApiUiIntegrationTests
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  9.075 s
+[INFO] Finished at: 2026-03-24T14:37:05+07:00
+[INFO] ------------------------------------------------------------------------
